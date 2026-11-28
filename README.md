@@ -1,6 +1,6 @@
 <!-- Dynamic Multi-Color Typing Header -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=50&pause=1000&color=D10000&center=true&vCenter=true&width=900&lines=CYBERSECURITY+ANALYST;VAPT+PRACTITIONER+(CSA+GHANA);AWS+CLOUD+SECURITY;OFFENSIVE+SECURITY+%26+RED+TEAM" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1200&size=60&pause=1200&color=D10000&center=true&vCenter=true&width=1000&lines=CYBERSECURITY+ANALYST;VAPT+PRACTITIONER+(CSA+GHANA);AWS+CLOUD+SECURITY;OFFENSIVE+SECURITY+%26+RED+TEAM" alt="Typing SVG" />
 </div>
 <!-- Contact Badges -->
 <div align="center">
