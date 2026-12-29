@@ -65,10 +65,6 @@ Cybersecurity and IT professional accredited as a Vulnerability Assessment and P
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sunsum24&theme=radical&hide_border=true" alt="GitHub Streak" width="48%" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunsum24&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
-
 ---
 
 ##  Verified Certifications & Badges
