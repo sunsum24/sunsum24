@@ -15,10 +15,10 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 Cybersecurity and IT professional accredited as a Vulnerability Assessment and Penetration Testing (VAPT) Practitioner by the Cyber Security Authority of Ghana, with practical exposure to vulnerability scanning, penetration-testing tools, security operations, IT support, systems administration and database management. Familiar with Kali Linux, Nmap and Burp Suite, alongside AWS security fundamentals, identity and access management, encryption, security logging, Python scripting and SQL. Experienced in supporting vulnerability-scanning activities, reviewing access controls, deploying baseline endpoint security patches, managing system configurations and maintaining locally hosted databases. Currently pursuing a BSc in Computer Science with a Cybersecurity specialisation. Open to remote, hybrid and on-site opportunities.
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 <div align="left">
   <a href="https://www.kali.org/">
     <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
@@ -48,7 +48,7 @@ Cybersecurity and IT professional accredited as a Vulnerability Assessment and P
 
 ---
 
-## 🚀 Featured Engineering Projects
+##  Featured Engineering Projects
 
 | Project | Description | Tools Used |
 | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ Cybersecurity and IT professional accredited as a Vulnerability Assessment and P
 
 ---
 
-## 📊 GitHub Analytics
+##  GitHub Analytics
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sunsum24&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sunsum24&theme=radical&hide_border=true" alt="GitHub Streak" width="48%" />
@@ -71,7 +71,7 @@ Cybersecurity and IT professional accredited as a Vulnerability Assessment and P
 
 ---
 
-## 📜 Verified Certifications & Badges
+##  Verified Certifications & Badges
 
 | Certification | Issuing Organization | Verification Link |
 | :--- | :--- | :--- |
@@ -95,7 +95,7 @@ Cybersecurity and IT professional accredited as a Vulnerability Assessment and P
 In compliance with the European General Data Protection Regulation (GDPR), I hereby authorize the processing of my personal data contained in this portfolio and attached documents for recruitment and selection purposes. 
 
 ---
-## DISCLAIMER ⚠️ 
+## DISCLAIMER 
 <div align = "left">
      All tools and scripts in this portfolio are strictly for authorized penetration testing, Red Team engagements, and educational purposes. Unauthorized use is illegal
 
